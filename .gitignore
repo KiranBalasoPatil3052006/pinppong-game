@@ -1,0 +1,20 @@
+# Dependencies
+/node_modules
+/npm-debug.log*
+/yarn-error.log*
+/pnpm-debug.log*
+
+# Testing
+/coverage
+/.nyc_output
+
+# Production
+/build
+/dist
+/tmp/
+
+# Environment Variables and Secrets
+.env
+.env.development
+.env.production
+.DS_Store # Mac operating system files
